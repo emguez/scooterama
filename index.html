@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scooterama Shop</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="logo">
+      <span class="logo-icon">🛴</span>
+      <span class="logo-text">Scooterama</span>
+    </div>
+
+    <div class="cart-widget" onclick="showCart()">
+      <span class="cart-icon">🛒</span>
+      <span id="cartCounter">0</span>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#hero" onclick="closeNav()">Home</a></li>
+      <li><a href="#productsSection" onclick="closeNav()">Scooters</a></li>
+      <li><a href="#about" onclick="closeNav()">About</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <h1>Find Your Perfect Scooter</h1>
+        <p>City, campus, and electric scooters built for smooth rides, style, and everyday adventures.</p>
+        <a href="#productsSection" class="hero-btn">Shop Scooters</a>
+      </div>
+    </section>
+
+    <section id="productsSection" class="products-section">
+      <h2>Our Scooters</h2>
+      <p>Click a scooter to view details and add it to your cart.</p>
+      <div id="products" class="products-grid"></div>
+    </section>
+
+    <section id="about" class="about-section">
+      <h2>About Scooterama</h2>
+      <p>At Scooterama, we curate a collection of scooters designed for real-world use: comfortable, durable, and fun.
+      Whether you ride to work, class, or along the waterfront, there’s a model tuned for your lifestyle.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Scooterama. All rights reserved.</p>
+  </footer>
+
+  <div id="lightbox" onclick="hideBox()"></div>
+
+  <div id="productCard">
+    <div class="product-card-inner">
+      <button class="product-card-close" onclick="hideCard()">✕</button>
+      <div id="productCardLeft" class="product-card-left"></div>
+      <div id="productCardRight" class="product-card-right"></div>
+    </div>
+  </div>
+
+  <div id="cartPanel"></div>
+
+  <script src="js/jquery.js"></script>
+  <script src="js/Item.js"></script>
+  <script src="js/Cart.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+
+</html>
